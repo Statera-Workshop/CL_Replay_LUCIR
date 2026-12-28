@@ -1,0 +1,50 @@
+{
+  "model": "cl_lucir_s779",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.8656671146551768,
+  "baseline": 0.16686494695022702,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.1769
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 00:58:03",
+  "extra": {
+    "til": [
+      0.985981285572052,
+      0.9861111044883728,
+      0.9641577005386353,
+      0.9595782160758972,
+      0.9884297251701355,
+      0.9861592054367065
+    ],
+    "cil": [
+      0.9299064874649048,
+      0.8456790447235107,
+      0.883512556552887,
+      0.8172231912612915,
+      0.8214876055717468,
+      0.89619380235672
+    ],
+    "forgetting": 0.03893178701400757,
+    "ref_forgetting": 0.9737770253792405,
+    "prox": 0,
+    "scenario": "CIL",
+    "ref_sequential": 0.16686494695022702,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 779,
+    "train_min": 0.6,
+    "peak_vram_gb": 0.72,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.7932765157774142,
+  "last10_loss": 0.5689951258748853,
+  "steps": 100,
+  "gpu_h": 0.011,
+  "end": "2026-12-29 00:58:42"
+}
